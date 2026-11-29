@@ -1,8 +1,8 @@
 <?php
 $host = 'localhost';
 $dbName = 'equipment_db';
-$username = 'root';      // XAMPP default. Change if your instructor gave other credentials.
-$password = '';          // XAMPP default is an empty password.
+$username = 'root';      
+$password = '';          
 
 try {
     $pdo = new PDO(
